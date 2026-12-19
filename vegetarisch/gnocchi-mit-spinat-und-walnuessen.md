@@ -10,7 +10,7 @@
 - 50g Walnüsse, geröstet und gehackt
 - Parmesan, gerieben
 
-## Gnocci frisch zubereiten
+## Gnocchi frisch zubereiten
 
 1. Ein großes Backblech mit Backpapier auslegen.
 2. Einen großen Topf Wasser zum Kochen bringen.
