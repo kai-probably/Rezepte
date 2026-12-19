@@ -39,7 +39,7 @@
 - [Frühstücks-Quesadilla mit Ei, Bohnen & Cheddar](vegetarisch/fruehstueks-quesadillas.md)
 - [Gebratener Fenchel](vegetarisch/gebratener-fenchel.md)
 - [Gerds Pizzateig](vegetarisch/gerds-pizzateig.md)
-- [Gnocchi with burnt butter and walnuts](vegetarisch/gnocchi-with-burnt-butter-and-walnuts.md)
+- [Gnocchi mit Spinat und Walnüssen](vegetarisch/gnocchi-mit-spinat-und-walnuessen.md)
 - [Goldener Weißkohl mit Koriander](vegetarisch/goldener-weisskohl.md)
 - [Granola Müsli mit Feigen](vegetarisch/granola-musli-mit-feigen.md)
 - [Homemade Mac N Cheese](vegetarisch/homemade-mac-n-cheese.md)
