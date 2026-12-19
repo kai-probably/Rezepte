@@ -20,7 +20,7 @@
 ## Zubereitung
 
 1. Währenddessen die **Butter (125 g)** in einer großen Pfanne bei mittlerer Hitze schmelzen. 2–3 Minuten erhitzen, bis sie schäumt und leicht bräunt.
-2. Die **Salbeiblätter (½ Tasse)** dazugeben und 1–2 Minuten knusprig braten. Mit einem Schaumlöffel herausheben und auf einen Teller legen.
+2. Die **8–10 Salbeiblätter** dazugeben und 1–2 Minuten knusprig braten. Mit einem Schaumlöffel herausheben und auf einen Teller legen.
 3. **Knoblauch (2 zerdrückte Zehen)**, die **Gnocchi** und den **Babyspinat (120 g)** in die Pfanne geben.
 4. Mit Salz und Pfeffer würzen. Unter Schwenken braten, bis die Gnocchi mit der Buttermischung überzogen und die Spinatblätter zusammengefallen sind.
 
